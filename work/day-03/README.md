@@ -12,7 +12,7 @@
 | Таблица UTM-разметки | `docs/utm.csv` |
 | QR-код | `docs/qr-u-12.png` |
 | Рекламный макет | `docs/afisha.pdf` |
-| Карта событий GA4 | `docs/events.md` — если файл добавлен в репозиторий |
+| Карта событий GA4 | `docs/events.md` |
 | Аналитическая записка | `docs/report.md` |
 | Скриншоты проверок | `screens/` |
 
